@@ -1,4 +1,4 @@
-# mediCare API
+# mediCare
 
 A robust, modular Backend API built with Node.js, Express, and MongoDB (Mongoose) for the mediCare application.
 
